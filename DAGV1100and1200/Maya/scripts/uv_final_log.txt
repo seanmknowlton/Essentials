@@ -1,0 +1,26 @@
+restored Fireplace -> ['WoodFloorSG', 'openPBRSurface3SG']
+restored Sofa -> ['openPBRSurface4SG', 'openPBRSurface2SG']
+restored Pillow -> ['openPBRSurface15SG']
+restored Small_Coffe_Table -> ['openPBRSurface2SG']
+restored Candle -> ['openPBRSurface11SG', 'openPBRSurface10SG']
+restored TV -> ['openPBRSurface17SG', 'openPBRSurface18SG']
+restored Remote -> ['openPBRSurface17SG']
+restored Pot -> ['openPBRSurface5SG']
+restored Planter -> ['openPBRSurface5SG']
+restored Side_Table -> ['openPBRSurface2SG']
+restored Aloe -> ['lambert6SG']
+reloaded CandleRN (C:/GitHub/Essentials/DAGV1100and1200/Maya/assets/LivingRoom/Candle.ma)
+reloaded Coffee_TableRN (C:/GitHub/Essentials/DAGV1100and1200/Maya/assets/LivingRoom/Coffee Table.ma)
+reloaded MagazineRN (C:/GitHub/Essentials/DAGV1100and1200/Maya/assets/LivingRoom/Magazine.ma)
+reloaded PillowRN (C:/GitHub/Essentials/DAGV1100and1200/Maya/assets/LivingRoom/Pillow.ma)
+Fireplace history=0 identity=True
+Sofa history=0 identity=True
+Pillow history=0 identity=True
+Small_Coffe_Table history=0 identity=True
+Candle history=0 identity=True
+TV history=0 identity=True
+Remote history=0 identity=True
+Pot history=0 identity=True
+Planter history=0 identity=True
+Aloe history=0 identity=True
+saved C:/GitHub/Essentials/DAGV1100and1200/Maya/scenes/My Scenes/Unit5_LivingRoom.ma

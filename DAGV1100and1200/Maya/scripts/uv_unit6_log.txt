@@ -1,0 +1,41 @@
+---- Fireplace (Fireplace)
+  overlapFaces=6 outOfRange=False
+  repacked with u3dLayout
+  after pack overlapFaces=6 outOfRange=False
+  after unfold+pack overlapFaces=0 outOfRange=False
+  snapshot C:/GitHub/Essentials/DAGV1100and1200/Maya/images/Fireplace_UV.png
+---- Sofa (Couch)
+  overlapFaces=7 outOfRange=False
+  repacked with u3dLayout
+  after pack overlapFaces=7 outOfRange=False
+  after unfold+pack overlapFaces=0 outOfRange=False
+  snapshot C:/GitHub/Essentials/DAGV1100and1200/Maya/images/Couch_UV.png
+---- Pillow (Pillow)
+  overlapFaces=0 outOfRange=False
+  snapshot C:/GitHub/Essentials/DAGV1100and1200/Maya/images/Pillow_UV.png
+---- Small_Coffe_Table (SmallTable)
+  overlapFaces=0 outOfRange=False
+  snapshot C:/GitHub/Essentials/DAGV1100and1200/Maya/images/SmallTable_UV.png
+---- Candle (Candle)
+  overlapFaces=0 outOfRange=False
+  snapshot C:/GitHub/Essentials/DAGV1100and1200/Maya/images/Candle_UV.png
+---- TV (TV)
+  overlapFaces=0 outOfRange=False
+  snapshot C:/GitHub/Essentials/DAGV1100and1200/Maya/images/TV_UV.png
+---- Remote (Remote)
+  overlapFaces=10 outOfRange=False
+  repacked with u3dLayout
+  after pack overlapFaces=10 outOfRange=False
+  after unfold+pack overlapFaces=6 outOfRange=False
+  snapshot C:/GitHub/Essentials/DAGV1100and1200/Maya/images/Remote_UV.png
+---- Pot (Pot)
+  overlapFaces=0 outOfRange=False
+  snapshot C:/GitHub/Essentials/DAGV1100and1200/Maya/images/Pot_UV.png
+---- Planter (Planter)
+  overlapFaces=0 outOfRange=False
+  snapshot C:/GitHub/Essentials/DAGV1100and1200/Maya/images/Planter_UV.png
+---- Side_Table (SideTable)
+  overlapFaces=2 outOfRange=False
+  repacked with u3dLayout
+  after pack overlapFaces=0 outOfRange=False
+  snapshot C:/GitHub/Essentials/DAGV1100and1200/Maya/images/SideTable_UV.png

@@ -1,0 +1,4 @@
+Fireplace overlapFaces before=0 after=0
+Planter overlapFaces before=0 after=0
+Side_Table overlapFaces before=0 after=0
+Aloe overlapFaces before=160 after=0

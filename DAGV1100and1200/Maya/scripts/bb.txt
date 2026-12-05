@@ -1,0 +1,6 @@
+Pillow [-1.02, -0.32, -0.27, 0.82, 1.05, 0.8] vis=True ls=['|Pillow']
+Candle [-1.19, -1.04, -1.23, 1.22, 1.32, 1.21] vis=True ls=['|Candle']
+Candle2:Candle [0.69, 1.22, -1.18, 0.82, 1.34, -1.05] vis=True ls=['|Candle2:Candle']
+Pillow1:Pillow [-0.04, 0.76, -0.27, 0.15, 1.26, 0.26] vis=True ls=['|Pillow1:Pillow']
+Sofa [-1.23, 0.3, -0.66, -0.4, 1.07, 0.89] vis=True ls=['|Sofa']
+Remote [-0.07, 1.22, -1.25, 0.07, 1.25, -1.01] vis=True ls=['|Remote']

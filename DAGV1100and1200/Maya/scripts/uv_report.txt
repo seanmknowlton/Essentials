@@ -1,0 +1,73 @@
+== |DioramaBottom  (1 meshes)
+   |DioramaBottom                                               f=6 shells=6 outUV=0 noUVface=0 stretchCV=0.00 uvArea=1.841 hist=0 frozen=False sg=openPBRSurface5SG
+== |Walls  (1 meshes)
+   |Walls                                                       f=28 shells=9 outUV=46 noUVface=0 stretchCV=1.75 uvArea=6.035 hist=7 frozen=False sg=openPBRSurface12SG,openPBRSurface6SG,openPBRSurface13SG
+== |WoodPlanks  (1 meshes)
+   |WoodPlanks                                                  f=1664 shells=848 outUV=0 noUVface=0 stretchCV=0.14 uvArea=0.590 hist=0 frozen=False sg=WoodFloorSG
+== |Poster  (1 meshes)
+   |Poster                                                      f=18 shells=2 outUV=0 noUVface=0 stretchCV=0.80 uvArea=1.140 hist=0 frozen=False sg=openPBRSurface8SG,openPBRSurface14SG
+== |Fireplace  (1 meshes)
+   |Fireplace                                                   f=94 shells=12 outUV=0 noUVface=0 stretchCV=0.13 uvArea=0.585 hist=0 frozen=False sg=WoodFloorSG,openPBRSurface3SG
+== |Remote  (1 meshes)
+   |Remote                                                      f=330 shells=15 outUV=0 noUVface=0 stretchCV=0.26 uvArea=0.821 hist=0 frozen=False sg=openPBRSurface17SG
+== |TV  (1 meshes)
+   |TV                                                          f=18 shells=2 outUV=0 noUVface=0 stretchCV=0.00 uvArea=0.912 hist=0 frozen=False sg=openPBRSurface17SG,openPBRSurface18SG
+== |Poster1  (1 meshes)
+   |Poster1                                                     f=22 shells=2 outUV=0 noUVface=0 stretchCV=1.35 uvArea=1.232 hist=6 frozen=False sg=openPBRSurface13SG,openPBRSurface14SG,openPBRSurface9SG
+== |Sofa  (1 meshes)
+   |Sofa                                                        f=164 shells=21 outUV=277 noUVface=0 stretchCV=0.16 uvArea=3.123 hist=0 frozen=False sg=openPBRSurface4SG,openPBRSurface2SG
+== |Firewood  (4 meshes)
+   |Firewood|Log                                                f=60 shells=3 outUV=0 noUVface=0 stretchCV=0.04 uvArea=0.741 hist=0 frozen=False sg=openPBRSurface7SG,WoodFloorSG
+   |Firewood|Log1                                               f=60 shells=3 outUV=0 noUVface=0 stretchCV=0.04 uvArea=0.730 hist=0 frozen=False sg=openPBRSurface7SG,WoodFloorSG
+   |Firewood|Log2                                               f=60 shells=3 outUV=0 noUVface=0 stretchCV=0.04 uvArea=0.741 hist=0 frozen=False sg=openPBRSurface7SG,WoodFloorSG
+   |Firewood|Log3                                               f=60 shells=3 outUV=0 noUVface=0 stretchCV=0.04 uvArea=0.741 hist=0 frozen=False sg=openPBRSurface7SG,WoodFloorSG
+== |Pot  (1 meshes)
+   |Pot                                                         f=104 shells=3 outUV=0 noUVface=0 stretchCV=0.08 uvArea=0.407 hist=0 frozen=False sg=openPBRSurface5SG
+== |Planter  (1 meshes)
+   |Planter                                                     f=117 shells=5 outUV=0 noUVface=0 stretchCV=0.05 uvArea=0.448 hist=0 frozen=False sg=openPBRSurface5SG
+== |Book  (1 meshes)
+   |Book                                                        f=32 shells=4 outUV=0 noUVface=0 stretchCV=0.22 uvArea=0.617 hist=0 frozen=False sg=lambert2SG,openPBRSurface13SG
+== |Small_Coffe_Table  (1 meshes)
+   |Small_Coffe_Table                                           f=114 shells=14 outUV=0 noUVface=0 stretchCV=0.06 uvArea=2.133 hist=0 frozen=False sg=openPBRSurface2SG
+== |Side_Table  (1 meshes)
+   |Side_Table                                                  f=114 shells=14 outUV=0 noUVface=0 stretchCV=0.14 uvArea=1.916 hist=0 frozen=False sg=openPBRSurface2SG
+== |Aloe  (1 meshes)
+   |Aloe                                                        f=280 shells=7 outUV=1 noUVface=0 stretchCV=0.13 uvArea=0.725 hist=0 frozen=False sg=lambert6SG
+== |Plant  (1 meshes)
+   |Plant                                                       f=3740 shells=130 outUV=0 noUVface=0 stretchCV=0.52 uvArea=0.777 hist=0 frozen=False sg=lambert6SG
+== |Candle  (1 meshes)
+   |Candle                                                      f=117 shells=5 outUV=0 noUVface=0 stretchCV=0.01 uvArea=0.473 hist=0 frozen=False sg=openPBRSurface11SG,openPBRSurface10SG
+== |Pillow  (1 meshes)
+   |Pillow                                                      f=70 shells=2 outUV=0 noUVface=0 stretchCV=0.04 uvArea=0.446 hist=0 frozen=False sg=openPBRSurface15SG
+== |Magazine  (1 meshes)
+   |Magazine                                                    f=54 shells=4 outUV=0 noUVface=0 stretchCV=0.56 uvArea=0.566 hist=0 frozen=False sg=lambert5SG,openPBRSurface13SG
+== |pSphere1  (1 meshes)
+   |pSphere1                                                    f=400 shells=1 outUV=0 noUVface=0 stretchCV=0.60 uvArea=0.950 hist=1 frozen=False sg=initialShadingGroup
+== |group2  (1 meshes)
+   |group2|pasted__group1|pasted__pasted__pSphere1              f=400 shells=1 outUV=0 noUVface=0 stretchCV=0.60 uvArea=0.950 hist=1 frozen=False sg=initialShadingGroup
+== |group3  (1 meshes)
+   |group3|pasted__pSphere1                                     f=400 shells=1 outUV=0 noUVface=0 stretchCV=0.60 uvArea=0.950 hist=1 frozen=False sg=initialShadingGroup
+== |group4  (1 meshes)
+   |group4|pasted__group3|pasted__pasted__pSphere1              f=400 shells=1 outUV=0 noUVface=0 stretchCV=0.60 uvArea=0.950 hist=1 frozen=False sg=initialShadingGroup
+== |group5  (1 meshes)
+   |group5|pasted__group3|pasted__pasted__pSphere1              f=400 shells=1 outUV=0 noUVface=0 stretchCV=0.60 uvArea=0.950 hist=1 frozen=False sg=initialShadingGroup
+== |group6  (1 meshes)
+   |group6|pasted__group5|pasted__pasted__group3|pasted__pasted__pasted__pSphere1 f=400 shells=1 outUV=0 noUVface=0 stretchCV=0.60 uvArea=0.950 hist=1 frozen=False sg=initialShadingGroup
+== |pCube1  (1 meshes)
+   |pCube1                                                      f=6 shells=1 outUV=8 noUVface=0 stretchCV=2.54 uvArea=1.363 hist=2 frozen=False sg=openPBRSurface16SG
+== |pCube2  (1 meshes)
+   |pCube2                                                      f=6 shells=1 outUV=0 noUVface=0 stretchCV=2.15 uvArea=0.375 hist=1 frozen=False sg=openPBRSurface13SG
+== |pCube3  (1 meshes)
+   |pCube3                                                      f=6 shells=1 outUV=0 noUVface=0 stretchCV=2.26 uvArea=0.375 hist=0 frozen=False sg=openPBRSurface18SG
+== |pCube4  (1 meshes)
+   |pCube4                                                      f=6 shells=1 outUV=0 noUVface=0 stretchCV=2.79 uvArea=0.375 hist=0 frozen=False sg=openPBRSurface2SG
+== |pCube5  (1 meshes)
+   |pCube5                                                      f=6 shells=1 outUV=0 noUVface=0 stretchCV=1.60 uvArea=0.375 hist=0 frozen=False sg=openPBRSurface18SG
+== |Coffee_Table:Coffee_Table  (1 meshes)
+   |Coffee_Table:Coffee_Table                                   f=172 shells=20 outUV=0 noUVface=0 stretchCV=0.11 uvArea=1.629 hist=110 frozen=False sg=openPBRSurface2SG
+== |Magazine1:Magazine  (1 meshes)
+   |Magazine1:Magazine                                          f=54 shells=4 outUV=0 noUVface=0 stretchCV=0.73 uvArea=0.566 hist=0 frozen=False sg=lambert4SG,openPBRSurface13SG
+== |Pillow1:Pillow  (1 meshes)
+   |Pillow1:Pillow                                              f=70 shells=2 outUV=0 noUVface=0 stretchCV=0.04 uvArea=0.446 hist=3 frozen=False sg=openPBRSurface15SG
+== |Candle2:Candle  (1 meshes)
+   |Candle2:Candle                                              f=117 shells=5 outUV=0 noUVface=0 stretchCV=0.01 uvArea=0.473 hist=16 frozen=False sg=openPBRSurface11SG,openPBRSurface10SG
