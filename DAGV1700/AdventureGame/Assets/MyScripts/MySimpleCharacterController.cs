@@ -15,6 +15,7 @@ using UnityEngine;
 ///  - Added ResetVelocity() and SetCanMove() so other scripts
 ///    (FallCheckpoint, PlayerHealth) can respawn or freeze the player.
 ///  - The player can push loose boxes, and touching a MyFallingBox makes it fall.
+///  - SetJumpForce() lets a pickup (the Jump Boost) make jumps higher.
 /// </summary>
 [Tooltip("Controls basic movement of a 2D platformer character.")]
 [RequireComponent(typeof(CharacterController))]
@@ -130,6 +131,12 @@ public class MySimpleCharacterController : MonoBehaviour
         var velocity = body.linearVelocity;
         velocity.x = hit.moveDirection.x * pushSpeed;
         body.linearVelocity = velocity;
+    }
+
+    /// <summary>Changes how high the player jumps (used by the Jump Boost pickup).</summary>
+    public void SetJumpForce(float value)
+    {
+        jumpForce = value;
     }
 
     /// <summary>Stops all falling/jumping motion (used when respawning).</summary>

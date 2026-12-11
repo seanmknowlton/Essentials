@@ -17,6 +17,9 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody))]
 public class MyFallingBox : MonoBehaviour
 {
+    [Tooltip("Hold the box still until the player touches it. Untick for a loose crate that can be pushed right away.")]
+    public bool startHeld = true;
+
     [Tooltip("Fall when the player touches the box. Untick to make it stay up forever.")]
     public bool dropWhenTouched = true;
 
@@ -46,7 +49,7 @@ public class MyFallingBox : MonoBehaviour
 
         // Keep the box flat in the 2D plane: no sliding toward/away from the camera, no tumbling.
         rb.constraints = RigidbodyConstraints.FreezePositionZ | RigidbodyConstraints.FreezeRotation;
-        rb.isKinematic = true;   // hold it in the air until the player touches it
+        rb.isKinematic = startHeld;   // hold it in the air until the player touches it
     }
 
     private void Update()
@@ -89,6 +92,7 @@ public class MyFallingBox : MonoBehaviour
         rb.isKinematic = true;
         yield return new WaitForSeconds(resetDelay);
         transform.SetPositionAndRotation(startPosition, startRotation);
+        rb.isKinematic = startHeld;
         resetting = false;
     }
 }
